@@ -1,0 +1,13 @@
+[project]
+name = "scanlinerfx"
+description = "ScanlinerFX"
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Rimor-dev/ComfyUI-ScanlinerFX"
+
+[tool.comfy]
+PublisherId = "rimor"
+DisplayName = "ScanlinerFX"
