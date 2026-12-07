@@ -25,6 +25,3 @@ A custom node for ComfyUI that applies a CRT scanline effect to images.
 
 MIT
 
----
-
-Want me to add a workflow example (before/after screenshot) or a parameter reference table? Just say the word.
