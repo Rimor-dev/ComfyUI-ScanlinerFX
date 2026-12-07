@@ -16,15 +16,6 @@ A custom node for ComfyUI that applies a CRT scanline effect to images.
 
 <img src="example workflow/flow.png" alt="main" width="50%">
 
-## Installation
-
-```bash
-cd ComfyUI/custom_nodes
-git clone https://github.com/<username>/ComfyUI-ScanlinerFX.git
-```
-
-Restart ComfyUI. The node will appear under `Rimor_dev/postprocess` as **Scanline Effect**.
-
 ## Requirements
 
 - ComfyUI (current version)
