@@ -14,7 +14,7 @@ A custom node for ComfyUI that applies a CRT scanline effect to images.
 - **Noise** — color or monochrome, with adjustable strength and choice of order (before/after blending)
 - **Vignette** — radial darkening from center to edges with adjustable strength
 
-<img src="example workflow/2026-12-07_20-41-09.png" alt="main" width="50%">
+<img src="example workflow/flow.png" alt="main" width="50%">
 
 ## Installation
 
